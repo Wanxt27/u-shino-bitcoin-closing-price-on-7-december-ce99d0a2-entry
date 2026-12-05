@@ -1,0 +1,1 @@
+{"description":"One exact Bitcoin price call for the Binance BTC/USDT daily close on 7 December 2026, with one sentence of concrete reasoning.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"u-shino-bitcoin-closing-price-on-7-december-ce99d0a2-entry","scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
